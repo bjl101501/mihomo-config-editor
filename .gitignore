@@ -1,0 +1,16 @@
+# 本地临时与隐私配置文件（禁止提交到 GitHub）
+*.yaml
+*.yml
+*.txt
+*.conf
+*.log
+*.json
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# WorkBuddy 工作区记忆目录
+.workbuddy/
